@@ -1,0 +1,12 @@
+git add. 
+git commit -m "Created a favorites.txt file and added a title"
+1. Football/soccer
+2. Music
+3. Fashion
+4. Favourite book Relentless
+5. Being with friends
+6. Arsenal
+7. Real Madrid
+8. My mom
+9. South Africa
+10. William Saliba
